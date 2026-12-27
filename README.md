@@ -1,16 +1,23 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://siliconcorniche.com"><img src="https://raw.githubusercontent.com/silicon-corniche/.github/main/profile/banner.jpg" alt="Silicon Corniche: the Khobar Corniche at night with glass headquarters along the shore" width="100%"></a>
+</p>
 
-<!--
-**siliconcorniche/siliconcorniche** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Silicon Corniche
 
-Here are some ideas to get you started:
+**Startups, together on one shore.** The Khobar Corniche, Saudi Arabia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Founders who join take a glass headquarters on the Corniche: a storefront where companies can see the work and meet the people behind it.
+
+| For | What you find here |
+|---|---|
+| **Founders** | Show what you are building. We start with young founders. |
+| **Companies** | Find products to acquire, pilot or invest in. |
+| **Developers** | Follow the founders' projects as they go up here. |
+
+**21 fields**, including AI, healthcare, fintech, energy and quantum.
+
+### Get in touch
+
+[siliconcorniche.com](https://siliconcorniche.com) · [hello@siliconcorniche.com](mailto:hello@siliconcorniche.com)
+
+<sub>The scene is an artwork. The glass headquarters are digital. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub>
